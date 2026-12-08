@@ -36,7 +36,7 @@ It helps students:
 |------|------|
 | **Sidharth** | Backend & Database |
 | **Keerthana** | Frontend + UI/UX |
-| **Sankeerthana** | PPT & Documentation |
+| **Sankeerthana** | Ai & prompt engineering |
 | **Prudhvi** | Testing |
 
 ## ✨ Features
